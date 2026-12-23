@@ -4,3 +4,5 @@ data/
 # générés par « npm run exe »
 /Card Collector.exe
 desktop.ini
+# démo en ligne, générée par « node scripts/build-web.js »
+dist-web/

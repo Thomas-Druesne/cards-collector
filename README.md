@@ -41,3 +41,8 @@ Riftbound : riftbound.gg (dot.gg), TCGplayer, style Moxfield (TCG Stacked), simp
 - `node_modules\electron\dist\electron.exe test/electron-smoke.js <fichier.wav> [mtg|rb]` : chaîne complète micro → carte dans la fenêtre.
 
 Magic: The Gathering © Wizards of the Coast · Riftbound © Riot Games — logos et images utilisés pour un usage personnel.
+
+## Démo en ligne
+https://thomas-druesne.github.io/cards-collector/ : version navigateur, sans installation (`web/`).
+`node scripts/build-web.js` la génère dans `dist-web/` (à publier sur la branche `gh-pages`) avec la base de cartes locale,
+sans la collection personnelle. La collection du visiteur reste dans son navigateur ; la voix utilise la reconnaissance du navigateur.
