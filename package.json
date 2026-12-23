@@ -1,0 +1,23 @@
+{
+  "name": "card-collector",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Collection Magic & Riftbound, saisie vocale locale",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node test/match.test.js && node test/csv.test.js",
+    "exe": "node scripts/make-exe.js"
+  },
+  "dependencies": {
+    "@fontsource/barlow-semi-condensed": "^5.3.0",
+    "@fontsource/cinzel": "^5.3.0",
+    "@fontsource/montserrat": "^5.3.0",
+    "@fontsource/open-sans": "^5.3.0",
+    "@huggingface/transformers": "^4.3.2",
+    "electron": "^45.3.4"
+  },
+  "devDependencies": {
+    "rcedit": "^5.0.2"
+  }
+}

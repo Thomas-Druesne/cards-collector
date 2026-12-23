@@ -1,0 +1,6 @@
+node_modules/
+# collection personnelle, sauvegardes, cartes téléchargées et modèle vocal (recréés par l'app)
+data/
+# générés par « npm run exe »
+/Card Collector.exe
+desktop.ini
